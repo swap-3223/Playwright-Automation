@@ -1,0 +1,17 @@
+[
+    {"LoginData":
+    {
+        "username":"atest@gmail.com",
+        "password":"atest"
+    }
+    },
+    
+    {"ExpenseData":
+    {
+        "title":"Pizza",
+        "price":"450",
+        "type":"🍔 Food",
+        "date":"2026-02-07"
+    }
+}
+]
